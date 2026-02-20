@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "examplemod",
+	"id": "noghosts",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This mod aims to help new BTA modders.",
+	"name": "No Ghosts for Crying Whiny Ugly Stupid Boo Boo Babies",
+	"description": "Do you really need this?",
 	"authors": [
-		"Turnip Labs"
+		"kheppyだ。"
 	],
 	"contact": {
 		"homepage": "",
@@ -16,20 +16,20 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"turniplabs.examplemod.ExampleMod"
+			"io.github.olypolyu.noghosts.NoGhosts"
 		],
 		"beforeGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"io.github.olypolyu.noghosts.NoGhosts"
 		],
 		"afterGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"io.github.olypolyu.noghosts.NoGhosts"
 		],
 		"recipesReady": [
-			"turniplabs.examplemod.ExampleMod"
+			"io.github.olypolyu.noghosts.NoGhosts"
 		]
 	},
 	"mixins": [
-		"examplemod.mixins.json"
+		"noghosts.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",

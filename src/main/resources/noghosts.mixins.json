@@ -1,10 +1,12 @@
 {
   "required": true,
-  "package": "turniplabs.examplemod.mixin",
+  "package": "io.github.olypolyu.noghosts.mixin",
   "compatibilityLevel": "JAVA_${java}",
   "injectors": {
     "defaultRequire": 1
   },
-  "mixins": [],
+  "mixins": [
+    "GhastSpawnMixin"
+  ],
   "client": []
 }
